@@ -1,7 +1,7 @@
 # Fundamentals of Generative AI - Track 2: Class Imbalance and Generative Rebalancing
 
 **Course:** Introduction / Fundamentals of Generative AI (`MESIIN478526`) — ESILV A4  
-**Team:** Louis Le Forestier, Daphne Cortes, Baptiste Julie  
+**Team:** Louis Le Forestier, Daphne Cortesse, Baptiste Julie  
 **Deadline:** Thursday, December 3, 2026 at 7:00 PM (DVL)
 
 ---
@@ -32,7 +32,7 @@ The work is divided equally into **3 cohesive technical ownership blocks** (~33%
 | Team Member | Owned Technical Block | Notebook Sections | Key Deliverables & Oral Defense Scope |
 |---|---|---|---|
 | **Louis Le Forestier** | **Architecture, Tabular Pipeline & Tabular Generative Models** | Sections 0, 1, 3, 4, 7.5.1 | RTX 4060 local GPU setup & caching; `CasinoLimit` EDA, mixed `duration` parser & **per-class chronological split** justification; `TabularPreprocessor`; `TabCVAE` (hybrid MSE+CE), `TabCGAN` (WGAN-GP + Gumbel-Softmax), `TabCDDPM`; `CasinoLimit` a priori (marginals, correlations, PCA, DCR) & 18-classifier evaluation (`MLP`, `RF`, `CatBoost`). |
-| **Daphne Cortes** | **Image EDA, Classical Baselines & Image VAE / GAN** | Sections 2, 5, 6.1, 6.2, 7.5.3 | `DermaMNIST` EDA (`64x64` & `128x128`); **all classical rebalancing methods** (`RandomOverSampler`, `SMOTE`, `Classic Image Augmentation`); `ConvCVAE` & `cDCGAN` (Projection WGAN-GP); visual grids and **nearest-real-neighbor audit** on the 80-image `dermatofibroma` class (blur vs mode collapse). |
+| **Daphne Cortesse** | **Image EDA, Classical Baselines & Image VAE / GAN** | Sections 2, 5, 6.1, 6.2, 7.5.3 | `DermaMNIST` EDA (`64x64` & `128x128`); **all classical rebalancing methods** (`RandomOverSampler`, `SMOTE`, `Classic Image Augmentation`); `ConvCVAE` & `cDCGAN` (Projection WGAN-GP); visual grids and **nearest-real-neighbor audit** on the 80-image `dermatofibroma` class (blur vs mode collapse). |
 | **Baptiste Julie** | **Image Diffusion, CNN Evaluation & Cross-Dataset Synthesis** | Sections 6.3, 7, 7.5.2, 8 | **Conditional U-Net DDPM (`CondUNetDDPM`)** with Classifier-Free Guidance & DDIM sampling; exact PDF **DermaMNIST 3-block CNN** (`32->64->128->7`) across `64x64` and `128x128`; curse-of-dimensionality comparison (`64x64` vs `128x128`), CNN feature-space PCA/DCR, confusion matrices & false-alarm trade-off; final synthesis of the **5 Key Questions**. |
 
 ---
@@ -55,7 +55,7 @@ Projet/
 ├── rendu/                           # Final DVL deliverables
 │   ├── Report_Track2_Class_Imbalance.pdf
 │   ├── Report_Track2_Class_Imbalance.docx
-│   └── Track2_Class_Imbalance_gen1_T2_Julie_Cortes_Le_Forestier.html
+│   └── Track2_Class_Imbalance_gen1_T2_Julie_Cortesse_Le_Forestier.html
 ├── PRESENTATION_5MIN.md             # 5-minute oral script, keywords, charts to show & Q&A prep
 ├── GUIDE_COMPLET_TD.md              # Full French pedagogical guide explaining every algorithm & chart
 ├── README.md                        # Project overview & balanced 3-way team split

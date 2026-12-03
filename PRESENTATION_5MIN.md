@@ -1,6 +1,6 @@
 # Guide de Presentation Orale (5 minutes) — Track 2 : Class Imbalance
 
-**Equipe :** Louis Le Forestier, Daphne Cortes, Baptiste Julie  
+**Equipe :** Louis Le Forestier, Daphne Cortesse, Baptiste Julie  
 **Format de l'oral (15 min) :**
 1. **5 min :** Presentation chronometree (~1 min 40 s par personne)
 2. **5 min :** Questions sur la presentation (note d'equipe : 5/20)
@@ -25,7 +25,7 @@
 
 ---
 
-### Partie 2 — Daphne Cortes (1:40 -> 3:20) : Desequilibre Extreme (`DermaMNIST`), Methodes Classiques & Qualite Visuelle (VAE / GAN)
+### Partie 2 — Daphne Cortesse (1:40 -> 3:20) : Desequilibre Extreme (`DermaMNIST`), Methodes Classiques & Qualite Visuelle (VAE / GAN)
 
 **Graphiques / Tableaux a montrer :**
 - `artifacts/figures/05_dermamnist_eda_counts.png` (desequilibre extreme : 4 693 `nv` vs **80 `df`** et 99 `vasc`)
