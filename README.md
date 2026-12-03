@@ -52,7 +52,10 @@ The work is divided equally into **3 cohesive technical ownership blocks** (~33%
 ```text
 Projet/
 ├── Track2_Class_Imbalance.ipynb     # Main self-contained notebook (code, plots, analysis)
-├── Track2_Class_Imbalance.html      # Exported HTML deliverable with all outputs (for DVL)
+├── rendu/                           # Final DVL deliverables
+│   ├── Report_Track2_Class_Imbalance.pdf
+│   ├── Report_Track2_Class_Imbalance.docx
+│   └── Track2_Class_Imbalance_gen1_T2_Julie_Cortes_Le_Forestier.html
 ├── PRESENTATION_5MIN.md             # 5-minute oral script, keywords, charts to show & Q&A prep
 ├── GUIDE_COMPLET_TD.md              # Full French pedagogical guide explaining every algorithm & chart
 ├── README.md                        # Project overview & balanced 3-way team split
